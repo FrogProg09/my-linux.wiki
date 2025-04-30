@@ -70,3 +70,25 @@ chmod +x install.sh
 **Optional**
 
 If you want to have the same promt as I do, go to Promt page
+
+## Promt
+
+Personally, I use starship as my promt, here is guide for setting it up.
+
+If you want starship promt to work, you have to add one of these lines to the end of shell config respectively:
+
+.bashrc
+```
+eval "$(starship init bash)"
+```
+
+.zshrc
+```
+eval "$(starship init zsh)"
+```
+
+and ~/.config/fish/config.fish
+```
+starship init fish | source
+```
+And voila! now you have fully installed this setup!
