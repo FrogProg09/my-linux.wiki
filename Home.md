@@ -3,7 +3,7 @@
 In this wiki you will find some additional information about this project,
 such as:
 
-- [Installation]
-- [Configuration details]
+- **Installation**
+- **Configuration**
 
 I am still adding to it so this is not completed yet
