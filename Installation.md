@@ -31,6 +31,10 @@ So, there are two themes for now, it is dark and light gruvbox, depending on wan
 
 ## Gruvbox Dark
 
+Screenshots:
+
+![image alt](https://github.com/FrogProg09/my-linux/blob/82a8df9a627c601c8f17605d98d9bc224ee22d0d/images/clean.png)
+
 Choose from where you want to get your setup:
 
 - From aur:
@@ -51,6 +55,10 @@ chmod +x install.sh
 If you want to have the same promt as I do, go to Promt page
 
 ## Gruvbox Light
+
+Screenshots:
+
+![image alt](https://github.com/FrogProg09/my-linux/blob/0125a8255c04a4ab10bfb48d653e15e96e499151/images/clean-right.png)
 
 Choose from where you want to get your setup:
 
