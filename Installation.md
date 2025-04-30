@@ -1,0 +1,31 @@
+To install this setup I've created a script that will backup your cofings of programs that I use here in
+~/.config/hyprland-oldconfigs/*version* directory
+
+Now, there are two ways of installing each of two themes:
+- Inatalling from AUR
+
+- Building from source
+
+I am trying to keep aur packages up to date, but if you want to make sure you're on bleeding edge, you can build 
+it from source, in the end, there is literally no difference in these two. 
+
+**If you want to build from source, make sure to do these steps**
+
+My script works only with files so that is why you have to make sure that everything is installed on your system:
+
+```bash
+sudo pacman -Suy
+```
+```bash
+sudo pacman -S hyprland hyprlang hyprpaper hypridle hyprpolkitagent waybar rofi-wayland kitty nautilus mako starship git
+```
+
+```bash
+yay -S hyprlock
+```
+After it you will have installed all the dependencies for this setup.
+
+So, there are two themes for now, it is dark and light gruvbox, depending on want you want, choose further installation process:
+
+- [Gruvbox dark]
+- [Gruvbox light]
