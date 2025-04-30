@@ -25,7 +25,7 @@ sudo pacman -S hyprland hyprlang hyprpaper hypridle hyprpolkitagent waybar rofi-
 ```bash
 yay -S hyprlock
 ```
-After it you will have installed all the dependencies for this setup.
+After it you will have installed all of the dependencies for this setup.
 
 So, there are two themes for now, it is dark and light gruvbox, depending on want you want, choose further installation process.
 
