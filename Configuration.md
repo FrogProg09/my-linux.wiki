@@ -5,6 +5,8 @@ You can look through them to understand better what you've installed or to know 
 
 The idea of this project is to keep everything simple. That is why there are only a few files in each directory, it gives a base to go more complicated.
 
+In addition, there are files that imo worth mentioning, if you did not find what you needed, you can look it already in your ~/.config/program directory
+
 # Hyprland
 
 As a WM in my setup I use [Hyprland](https://github.com/hyprwm/Hyprland). Main hyprland configuration is located at **~/.config/hypr** directory. To change something in keybindings or window management, you should configure this part of setup.
@@ -108,3 +110,22 @@ input {
 ### Keybindings
 
 I have talked about my keybindings in README.md
+
+## hyprlock.conf
+
+I have a pretty basic configuration of hyprlock, if you have a desire to change it, here are some details about it.
+
+**Wallpapers**
+
+I declare wallpapers the simplest way you could think about, so if you need to change them, you will have to do it manually:
+```
+background {
+  monitor =
+  path = $HOME/.config/wallpapers/astronaut-gruvbox.jpg # changes depending on theme you installed  
+  blur_passes = 2
+  contrast = 0.8916
+  brightness = 0.8172
+  vibrancy = 0.1696
+  vibrancy_darkness = 0.0
+}
+```
