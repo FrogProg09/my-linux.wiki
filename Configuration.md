@@ -5,7 +5,7 @@ You can look through them to understand better what you've installed or to know 
 
 The idea of this project is to keep everything simple. That is why there are only a few files in each directory, it gives a base to go more complicated.
 
-In addition, there are files that imo worth mentioning, if you did not find what you needed, you can look it already in your ~/.config/program directory
+In addition, here are files that imo worth mentioning, if you did not find what you needed, you can look it already in your ~/.config/program directory
 
 # Hyprland
 
