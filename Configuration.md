@@ -115,7 +115,7 @@ I have talked about my keybindings in README.md
 
 I have a pretty basic configuration of hyprlock, if you have a desire to change it, here are some details about it.
 
-**Wallpapers**
+### Wallpapers
 
 I declare wallpapers the simplest way you could think about, so if you need to change them, you will have to do it manually:
 ```
