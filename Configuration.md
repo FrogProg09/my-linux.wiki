@@ -219,3 +219,54 @@ Group example
 
 If you want to do something specific, you can go to the awesome [waybar wiki](https://github.com/Alexays/Waybar/wiki).
 There are lots of modules that you can choose from.
+
+## style.css
+
+In this file you define appearence stuff, to learn more, you should go to [waybar styling wiki page](https://github.com/Alexays/Waybar/wiki/Styling).
+
+# Rofi 
+
+As an app launcher in my setup I use [rofi](https://github.com/davatorium/rofi), I find most preferable tool because it has nice documentation and support.
+
+For rofi that you see in my setup, I use only 2 files for each theme, it is config.rasi and gruvbox-*theme*-soft.rasi
+
+## config.rasi
+
+This file contains main configuration for rofi, here I tell rofi what width it has to be, rounding etc. 
+
+### configuration
+
+Here i tell rofi what font to use, format etc.
+
+```
+configuration {
+  display-drun: "";
+  drun-display-format: "{icon}{name}";
+  font: "JetBrainsMono Nerd Font Medium 12";
+  modi: "drun";
+  show-icons: false;
+} 
+```
+```
+* {
+  border: 0;
+  border-radius: 8;
+  margin: 0;
+  padding: 2;
+}
+```
+```
+window {
+  width: 350px;
+}
+```
+```
+listview {
+  lines: 8;
+}
+```
+
+## gruvbox-*theme*-soft.rasi 
+
+This file contains all the colors that rofi uses, basically, I've grabbed them from default themes and tweaked them a bit so it looks cleaner.
+If you have a desire to make something else, you can search for information on [rofi wiki](https://github.com/davatorium/rofi/wiki), and rofi manpages.
