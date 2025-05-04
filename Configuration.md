@@ -181,3 +181,41 @@ And the last thing that we do here is manage the position of the modules.
   // modules on the right
   "modules-right": ["group/system-stuff"],
 ```
+
+## modules.jsonc
+
+In this file you will find the decloration and general settings of each module, there are also decloration of groups.  
+I don't see a point to explane each and every module, but here is couple of examples.
+
+Module example
+```
+// network module
+
+"network": {
+  "format-wifi": "",
+  "format-ethernet":"",
+  "format-disconnected": "",
+  "tooltip-format-disconnected": "Error",
+  "tooltip-format-wifi": "{essid} ({signalStrength}%) ",
+  "tooltip-format-ethernet": "{ifname} 🖧 ",
+  "on-click": "kitty nmtui"
+},
+```
+
+Group example
+```
+// modules left group
+
+"group/info-stuff": {
+  "orientation": "horizontal",
+  "modules": [
+    "custom/launcher",
+    "custom/separator",
+    "clock",
+    "custom/separator",
+  ]
+},
+```
+
+If you want to do something specific, you can go to the awesome [waybar wiki](https://github.com/Alexays/Waybar/wiki).
+There are lots of modules that you can choose from.
