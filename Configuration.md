@@ -150,6 +150,8 @@ First of all, we include **modules.jsonc** file. More about it later.
 ]
 ```
 
+### Positon
+
 After that we define the positon of the bar.
 
 ```
@@ -159,6 +161,8 @@ After that we define the positon of the bar.
 // make the bar appear on the top
 "position": "top",
 ```
+
+### Modules
 
 And the last thing that we do here is manage the position of the modules.
 
