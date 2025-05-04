@@ -11,13 +11,13 @@ In addition, here are files that imo worth mentioning, if you did not find what 
 
 As a WM in my setup I use [Hyprland](https://github.com/hyprwm/Hyprland). Main hyprland configuration is located at **~/.config/hypr** directory. To change something in keybindings or window management, you should configure this part of setup.
 
-## hypland.conf 
+## hypland.conf
 
 In each theme, hyprland.conf file is about 300 lines, which is pretty small if we take out all of the comments.
 This file follows regular Hyprland configuration, here I am not gonna talk about every item, if you are looking for something specific,
 go to an awesome [wiki](https://wiki.hyprland.org/) of Hyprland.
 
-### From **monitors** till **environment variables** 
+### From **monitors** till **environment variables**
 there is all as you would expect, just change my programs and autostart sections to your needs.
 
 now it looks like this:
@@ -37,7 +37,7 @@ Autostart:
 
 exec-once = waybar &
 exec-once = hyprpaper &
-exec-once = hypridle 
+exec-once = hypridle
 exec-once = systemctl --user start hyprpolkitagent
 ```
 
@@ -63,7 +63,7 @@ window shape and opacity
 active_opacity = 1.0 # means no opacity
 inactive_opacity = 0.92
 rounding = 8
-``` 
+```
 blur
 ```
 blur {
@@ -91,7 +91,7 @@ animations {
   animation = fade, 1, 7, default
   animation = workspaces, 1, 6, default
 }
-``` 
+```
 
 ### Input
 
@@ -105,7 +105,7 @@ input {
   kb_options = grp:alt_shift_toggle
   kb_rules =
 }
-``` 
+```
 
 ### Keybindings
 
@@ -121,11 +121,59 @@ I declare wallpapers the simplest way you could think about, so if you need to c
 ```
 background {
   monitor =
-  path = $HOME/.config/wallpapers/astronaut-gruvbox.jpg # changes depending on theme you installed  
+  path = $HOME/.config/wallpapers/astronaut-gruvbox.jpg # changes depending on theme you installed
   blur_passes = 2
   contrast = 0.8916
   brightness = 0.8172
   vibrancy = 0.1696
   vibrancy_darkness = 0.0
 }
+```
+
+# Waybar
+
+As a bar in my setup I use [Waybar](https://github.com/Alexays/Waybar). The configuration of this bar is located at **~/.config/waybar** directory. To change the appearence of bar,
+position of it or edit modules that waybar uses, you should configure this part of setup.
+
+## config.jsonc
+
+In this file you will find the layout of modules and position of it, **in this file there is no module definitions**.
+
+### Include
+
+First of all, we include **modules.jsonc** file. More about it later.
+
+```
+// include modules file
+"include": [
+  "~/.config/waybar/modules.jsonc"
+]
+```
+
+After that we define the positon of the bar.
+
+```
+// make the bar as the top layer
+"layer": "top",
+
+// make the bar appear on the top
+"position": "top",
+```
+
+And the last thing that we do here is manage the position of the modules.
+
+```
+// moduler on the left
+  "modules-left": [
+    "group/info-stuff", 
+    "group/expand", 
+    "custom/separator",
+    "tray",
+  ],
+
+  // modules on the center
+  "modules-center": ["hyprland/workspaces"],
+
+  // modules on the right
+  "modules-right": ["group/system-stuff"],
 ```
