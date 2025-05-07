@@ -270,3 +270,11 @@ listview {
 
 This file contains all the colors that rofi uses, basically, I've grabbed them from default themes and tweaked them a bit so it looks cleaner.
 If you have a desire to make something else, you can search for information on [rofi wiki](https://github.com/davatorium/rofi/wiki), and rofi manpages.
+
+# Prompt
+
+For prompt in my terminal I prefer [starship](https://starship.rs/), in my opinion it looks better than 
+[powerlevel10k](https://github.com/romkatv/powerlevel10k) or  [ohmyzsh themes](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes).
+
+As for configuration of this file I've used [Pure preset](https://starship.rs/presets/pure-preset).
+If you have a desire to make your own configuration, you can look for help on  [Starship configuration page](https://starship.rs/config/).
