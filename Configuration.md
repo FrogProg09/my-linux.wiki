@@ -271,10 +271,26 @@ listview {
 This file contains all the colors that rofi uses, basically, I've grabbed them from default themes and tweaked them a bit so it looks cleaner.
 If you have a desire to make something else, you can search for information on [rofi wiki](https://github.com/davatorium/rofi/wiki), and rofi manpages.
 
-# Prompt
+# Other
+
+## Prompt
 
 For prompt in my terminal I prefer [starship](https://starship.rs/), in my opinion it looks better than 
 [powerlevel10k](https://github.com/romkatv/powerlevel10k) or  [ohmyzsh themes](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes).
 
 As for configuration of this file I've used [Pure preset](https://starship.rs/presets/pure-preset).
 If you have a desire to make your own configuration, you can look for help on  [Starship configuration page](https://starship.rs/config/).
+
+## Mako
+
+For notification deamon I use [mako](https://github.com/emersion/mako), it is simple and it was easy to configure, mako needs only one file.
+After waybar it was easy to tweak for my needs.
+
+## Wlogout 
+
+[Wlogout](https://github.com/ArtsyMacaw/wlogout) is a tool to have gui shutdown, lock, logout etc. buttons. The configuration of it is pretty easy.
+
+## Kitty
+
+For terminal emulator I like to use [kitty](https://github.com/kovidgoyal/kitty) bacause it is fast and can render pictures. 
+I use dark and light gruvbox theme for it, and Hack Nerd Font for it.
