@@ -8,8 +8,8 @@ Now, there are two ways of installing each of two themes:
 
 - Building from source
 
-I am trying to keep aur packages up to date, but if you want to make sure you're on bleeding edge, you can build 
-it from source, in the end, there is literally no difference in these two. 
+*I am trying to keep aur packages up to date, but if you want to make sure you're on bleeding edge, you can build 
+it from source, in the end, there is literally no difference in these two.* 
 
 **If you want to build from source, make sure to do these steps**
 
