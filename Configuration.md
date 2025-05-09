@@ -292,3 +292,11 @@ After waybar it was easy to tweak for my needs.
 
 For terminal emulator I like to use [kitty](https://github.com/kovidgoyal/kitty) bacause it is fast and can render pictures. 
 I use dark and light gruvbox theme for it, and Hack Nerd Font for it.
+
+### Cursor shape
+
+I prefer block shaped cursor, if you want to change it, you have to edit this line in kitty.conf
+```
+# block / beam / underline
+cursor_shape block
+```
