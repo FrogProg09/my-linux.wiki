@@ -19,11 +19,11 @@ My script works only with files so that is why you have to make sure that everyt
 sudo pacman -Suy
 ```
 ```bash
-sudo pacman -S hyprland hyprlang hyprpaper hypridle hyprpolkitagent waybar rofi-wayland kitty nautilus mako starship git
+sudo pacman -S hyprland hyprlang hyprpaper hypridle hyprpolkitagent hyprpicker hyprshot xdg-desktop-portal-hyprland xdg-desktop-portal-gtk blueman waybar rofi-wayland otf-font-awesome ttf-jetbrains-mono-nerd kitty nautilus mako starship git
 ```
 
 ```bash
-yay -S hyprlock
+yay -S hyprlock wlogout
 ```
 After it you will have installed all of the dependencies for this setup.
 
